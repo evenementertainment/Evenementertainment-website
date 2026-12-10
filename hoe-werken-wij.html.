@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoe werken wij? | Evenementertainment</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #070a20;
+      color: #fafafa;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #10152d;
+      padding: 22px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+      color: white;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #ff6fa5;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 85px 20px 65px;
+      background: linear-gradient(135deg, #151d3d, #25204a);
+    }
+
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      margin: 0 0 15px;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: auto;
+      color: #d5d7e5;
+      font-size: 18px;
+    }
+
+    .accent {
+      color: #ff6fa5;
+    }
+
+    main {
+      max-width: 1050px;
+      margin: auto;
+      padding: 65px 22px;
+    }
+
+    .intro {
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto 55px;
+    }
+
+    .intro h2 {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    .intro p {
+      color: #c9cada;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .step {
+      background: #151a35;
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 18px;
+      padding: 27px;
+    }
+
+    .number {
+      width: 42px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: #ff6fa5;
+      color: #10152d;
+      font-weight: bold;
+      font-size: 19px;
+      margin-bottom: 16px;
+    }
+
+    .step h3 {
+      font-size: 21px;
+      margin: 0 0 12px;
+    }
+
+    .step p {
+      color: #c9cada;
+      margin: 0;
+    }
+
+    .step ul {
+      color: #c9cada;
+      padding-left: 20px;
+    }
+
+    .closing {
+      margin-top: 55px;
+      padding: 45px 25px;
+      text-align: center;
+      border-radius: 20px;
+      background: linear-gradient(135deg, #25204a, #151d3d);
+    }
+
+    .closing h2 {
+      font-size: 29px;
+      margin-top: 0;
+    }
+
+    .closing p {
+      color: #d5d7e5;
+      max-width: 700px;
+      margin: 0 auto 25px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #ff6fa5;
+      color: #10152d;
+      padding: 13px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .button:hover {
+      background: #ff8bb7;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #aeb2c7;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 14px;
+    }
+
+    @media (max-width: 700px) {
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        justify-content: center;
+      }
+
+      .hero {
+        padding: 60px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a class="logo" href="index.html">Evenementertainment</a>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="verhuur.html">Verhuur</a>
+      <a href="index.html#dj">DJ</a>
+      <a href="hoe-werken-wij.html">Hoe werken wij?</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Hoe werken <span class="accent">wij?</span></h1>
+    <p>
+      Van het eerste idee tot een geslaagd evenement.
+      Ontdek hoe we samen jouw feest of evenement tot een succes maken.
+    </p>
+  </section>
+
+  <main>
+
+    <section class="intro">
+      <h2>Een geslaagd evenement begint met <span class="accent">persoonlijk contact</span></h2>
+      <p>
+        Bij Evenementertainment vinden we persoonlijk contact en maatwerk
+        belangrijk. Geen feest of evenement is hetzelfde. Daarom luisteren
+        we naar jouw wensen en stellen we samen een passend pakket samen.
+        Zo weet je precies waar je aan toe bent.
+      </p>
+    </section>
+
+    <section class="steps">
+
+      <article class="step">
+        <div class="number">1</div>
+        <h3>Persoonlijk contact</h3>
+        <p>
+          We beginnen met een persoonlijk gesprek. Je vertelt ons over
+          jouw plannen, ideeën en wensen. Samen bekijken we wat er nodig
+          is om jouw evenement tot een succes te maken.
+        </p>
+      </article>
+
+      <article class="step">
+        <div class="number">2</div>
+        <h3>Jouw evenement bespreken</h3>
+        <p>
+          Of het nu gaat om een bruiloft, kermis, verjaardag, jubileum,
+          bedrijfsborrel, open dag, privéfeest of thema-avond:
+          we bespreken de details en de sfeer die je voor ogen hebt.
+          Ook kijken we welke muziekgenres bij jouw avond en gasten passen.
+        </p>
+      </article>
+
+      <article class="step">
+        <div class="number">3</div>
+        <h3>Een passend pakket samenstellen</h3>
+        <p>
+          Op basis van jouw wensen stellen we een pakket op maat samen.
+          Denk bijvoorbeeld aan:
+        </p>
+        <ul>
+          <li>Alleen een DJ</li>
+          <li>DJ met licht en geluid</li>
+          <li>Een compleet totaalpakket</li>
+        </ul>
+        <p>
+          We kijken samen naar de gewenste apparatuur, verlichting
+          en uitstraling.
+        </p>
+      </article>
+
+      <article class="step">
+        <div class="number">4</div>
+        <h3>Tijden en locatie</h3>
+        <p>
+          We bespreken de gewenste begin- en eindtijd en bekijken
+          de locatie. Dit kan bijvoorbeeld een café, feestzaal,
+          bedrijfslocatie of gewoon bij jou thuis zijn.
+        </p>
+      </article>
+
+      <article class="step">
+        <div class="number">5</div>
+        <h3>Extra aankleding en decoratie</h3>
+        <p>
+          Wil je jouw evenement nét dat beetje extra geven?
+          Dan denken we graag mee over aanvullende mogelijkheden,
+          zoals lichtletters, ballonnen, decoratie en andere
+          sfeervolle extra's.
+        </p>
+        <p>
+          Zo kun je kiezen voor één compleet pakket, zonder dat je
+          zelf meerdere partijen hoeft te regelen.
+        </p>
+      </article>
+
+      <article class="step">
+        <div class="number">6</div>
+        <h3>Vrijblijvende prijsopgave</h3>
+        <p>
+          Wanneer alle wensen duidelijk zijn, ontvang je van ons
+          een vrijblijvende prijsopgave. Hierin staat overzichtelijk
+          wat we voor jouw evenement kunnen verzorgen.
+        </p>
+      </article>
+
+      <article class="step">
+        <div class="number">7</div>
+        <h3>Akkoord en boeking vastzetten</h3>
+        <p>
+          Ben je akkoord met de prijsopgave? Dan zetten we de
+          boeking definitief vast en gaan we aan de slag met
+          de verdere voorbereiding.
+        </p>
+      </article>
+
+    </section>
+
+    <section class="closing">
+      <h2>Eén aanspreekpunt, <span class="accent">alles geregeld!</span></h2>
+      <p>
+        Van het eerste gesprek tot de uitvoering van jouw evenement:
+        wij denken met je mee. We zorgen voor duidelijke afspraken,
+        persoonlijke aandacht en een pakket dat aansluit bij jouw wensen.
+        Jij geniet van het moment, wij zorgen voor de entertainment!
+      </p>
+      <a class="button" href="index.html#contact">Bespreek jouw evenement</a>
+    </section>
+
+  </main>
+
+  <footer>
+    © Evenementertainment – Alle rechten voorbehouden
+  </footer>
+
+</body>
+</html>
